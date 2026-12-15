@@ -1,0 +1,14 @@
+{
+  "name": "exco-preroll-impression-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paired control/trigger reproduction: early IMA content resume (remaining -1) and a missing EX.CO ad-impression",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node repro.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "24.43.1"
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="repro-inline">
+    <InLine>
+      <AdSystem version="1">Repro fixture</AdSystem>
+      <AdTitle>Silent 15-second test clip</AdTitle>
+      <Impression><![CDATA[https://repro.invalid/track/impression]]></Impression>
+      <Error><![CDATA[https://repro.invalid/track/error]]></Error>
+      <Creatives>
+        <Creative id="repro-linear">
+          <Linear>
+            <Duration>00:00:15</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://repro.invalid/track/start]]></Tracking>
+              <Tracking event="firstQuartile"><![CDATA[https://repro.invalid/track/firstQuartile]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://repro.invalid/track/midpoint]]></Tracking>
+              <Tracking event="thirdQuartile"><![CDATA[https://repro.invalid/track/thirdQuartile]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://repro.invalid/track/complete]]></Tracking>
+            </TrackingEvents>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="576" height="720" bitrate="150" scalable="true" maintainAspectRatio="true"><![CDATA[https://repro.invalid/fixture/ad-15s-silent.mp4]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

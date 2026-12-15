@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vmap:VMAP xmlns:vmap="http://www.iab.net/videosuite/vmap" version="1.0">
+  <vmap:AdBreak breakType="linear" breakId="preroll" timeOffset="start">
+    <vmap:AdSource id="repro" allowMultipleAds="false" followRedirects="true">
+      <vmap:VASTAdData>
+        <VAST version="3.0">
+          <Ad id="repro-wrapper">
+            <Wrapper>
+              <AdSystem>Repro fixture</AdSystem>
+              <VASTAdTagURI><![CDATA[https://repro.invalid/fixture/inline.xml]]></VASTAdTagURI>
+              <Impression><![CDATA[https://repro.invalid/track/wrapper-impression]]></Impression>
+              <Creatives><Creative><Linear><TrackingEvents/></Linear></Creative></Creatives>
+            </Wrapper>
+          </Ad>
+        </VAST>
+      </vmap:VASTAdData>
+    </vmap:AdSource>
+  </vmap:AdBreak>
+</vmap:VMAP>
