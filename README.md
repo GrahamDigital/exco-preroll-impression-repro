@@ -7,7 +7,7 @@ times and prints every IMA and EX.CO event in time order for each run, with a su
 
 ## Requirements
 
-- Node 20 or newer
+- Node 22.12 or newer
 - Google Chrome, or set `CHROME_PATH`
 - `npm install`, which installs only `puppeteer-core`. It downloads no browser.
 

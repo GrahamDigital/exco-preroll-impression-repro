@@ -64,7 +64,7 @@ early resume at −1 in 5/5 trigger runs and 0/5 controls.
 
 ## Steps to reproduce
 
-You need Node 20+ and Chrome.
+You need Node 22.12+ and Chrome.
 
 1. Clone this repository, then run `cd exco-preroll-impression-repro && npm install`.
 2. Run `node repro.mjs`. This is Step 1, IMA only. The summary should show

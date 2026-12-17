@@ -4,11 +4,13 @@
   "private": true,
   "description": "Paired control/trigger reproduction: early IMA content resume (remaining -1) and a missing EX.CO ad-impression",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "start": "node repro.mjs"
   },
   "dependencies": {
-    "puppeteer-core": "24.43.1"
+    "puppeteer-core": "26.3.0"
   }
 }
