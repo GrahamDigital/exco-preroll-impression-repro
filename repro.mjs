@@ -198,10 +198,11 @@ const UUID = "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}";
 const EXCO_ROUTES = [
   ["player.ex.co", new RegExp(`^/player/${UUID}$`, "i"), ["script"]],
   ["player.ex.co", /^\/(config|ads-home\.js|prebid-bundle)$/, ["script", "fetch", "xhr"]],
-  ["cdn.ex.co", /^\/player\/[A-Za-z0-9._\/-]+\.(js|css)$/, ["script", "stylesheet"]],
+  ["cdn.ex.co", /^\/player\/[A-Za-z0-9._\/-]+\.(js|css)$/, ["script", "stylesheet", "other"]],
   ["p.channelexco.com", /^\/player\/player\.js$/, ["fetch", "xhr", "script"]],
   ["ng.channelexco.com", /^\/player\/player\.js$/, ["fetch", "xhr", "script"]],
   ["mcd-playlist.ex.co", new RegExp(`^/api/v3/playlist/${UUID}$`, "i"), ["fetch", "xhr"]],
+  ["mcd-playlist.ex.co", /^\/api\/v2\/playlist$/, ["fetch", "xhr"]],
 ];
 const MEDIA = /\.(mp4|m4[sva]|m3u8|ts|mpd|webm|vtt)(?:$|[?#])/i;
 const excoReadOnly = (req, u) =>

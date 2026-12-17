@@ -66,9 +66,9 @@ of three ways:
 2. **Downloaded by the runner** as a read-only GET with no cookies, forwarding only `accept`,
    `user-agent`, `origin` and `referer`:
    - `player.ex.co/player/<uuid>`, `/config`, `/ads-home.js` and `/prebid-bundle`
-   - `cdn.ex.co/player/…(.js|.css)`
+   - `cdn.ex.co/player/…(.js|.css)`, including the player's worker script
    - `p|ng.channelexco.com/player/player.js` (the config, with the trimmed query)
-   - `mcd-playlist.ex.co/api/v3/playlist/<uuid>`
+   - `mcd-playlist.ex.co/api/v3/playlist/<uuid>`, or `/api/v2/playlist?id=…` on newer players
    - `imasdk.googleapis.com/js/sdkloader/ima3.js` and `/js/core/bridge*_en.html`
 
    In Step 1 the IMA files are the only downloads. With `--ima-dir` there are none.
